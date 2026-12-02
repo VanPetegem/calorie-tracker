@@ -61,6 +61,7 @@ kcal is built for one account per deployment: the first sign up creates it and c
 
 Details on required token permissions, migrations and backups are in [docs/architecture.md](docs/architecture.md).
 
+
 ## Docs
 
 - [Architecture](docs/architecture.md): request flow, data model, service worker, deploy and secrets
